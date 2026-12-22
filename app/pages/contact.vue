@@ -49,7 +49,7 @@ const site = useAppConfig();
           <div><dt>Address</dt><dd>1620 Foundry Row, Tacoma, WA 98421. The brass door at the end of the loading dock.</dd></div>
           <div><dt>Tasting bar</dt><dd>Saturdays, 9 AM to 2 PM</dd></div>
           <div><dt>Phone</dt><dd>(253) 555-0162, weekdays 8 to 4</dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:support@dreamr.design">support@dreamr.design</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:support@dreamrdesign.com">support@dreamrdesign.com</a></dd></div>
         </dl>
       </div>
     </div>

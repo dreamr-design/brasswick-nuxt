@@ -6,24 +6,24 @@
 
 <!-- theme:badges -->
 <p align="center">
-  <a href="https://dreamr-design.github.io/dreamr-web/websites/brasswick/preview"><img src="https://img.shields.io/badge/demo-live-b0233f" alt="demo: live"></a>
+  <a href="https://dreamrdesign.com/websites/brasswick/preview"><img src="https://img.shields.io/badge/demo-live-b0233f" alt="demo: live"></a>
   <a href="https://github.com/dreamr-design/brasswick-nuxt"><img src="https://img.shields.io/badge/format-Nuxt-b0233f" alt="format: Nuxt"></a>
   <img src="https://img.shields.io/badge/version-0.1.0-b0233f" alt="version: 0.1.0">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-free-b0233f" alt="license: free"></a>
-  <a href="https://dreamr-design.github.io/dreamr-web"><img src="https://img.shields.io/badge/more%20themes-Dreamr-b0233f" alt="more themes: Dreamr"></a>
+  <a href="https://dreamrdesign.com"><img src="https://img.shields.io/badge/more%20themes-Dreamr-b0233f" alt="more themes: Dreamr"></a>
 </p>
 <!-- /theme:badges -->
 
 Brasswick Roasting Co., a fictional eleven-person specialty coffee roaster in an old brass foundry on the Tacoma tideflats. Its shop sells four coffees by the bag (Kiambu AA, Hambela Wamena, Finca La Loma and the Foundry Blend) and two subscription boxes (the Pair and the Bench), every one roasted on Monday on a 1962 drum named Mabel and shipped on Tuesday, whole bean or ground to order. Every bag is drawn by hand with its own label.
 
-Live demo: https://dreamr-design.github.io/dreamr-web/websites/brasswick/preview
+Live demo: https://dreamrdesign.com/websites/brasswick/preview
 
 Source repo: https://github.com/dreamr-design/brasswick-nuxt
 
 <!-- theme:callout -->
 
 > [!NOTE]
-> This theme is free to use on any site, personal or commercial. The "Free theme by Dreamr" credit in the footer stays; to remove it, get a [credit-removal license](https://dreamr-design.github.io/dreamr-web/license).
+> This theme is free to use on any site, personal or commercial. The "Free theme by Dreamr" credit in the footer stays; to remove it, get a [credit-removal license](https://dreamrdesign.com/license).
 
 <!-- /theme:callout -->
 
@@ -65,7 +65,7 @@ To deploy, connect the repo to Netlify: the included `netlify.toml` runs that sa
 - `/contact/` Contact
 - `/blog/` The Roast Log Journal
 
-The pages show the email address support@dreamr.design: replace it with your own.
+The pages show the email address support@dreamrdesign.com: replace it with your own.
 
 ## Settings
 
@@ -96,4 +96,4 @@ The `free` license: use it on any site and keep the footer credit. See `LICENSE.
 
 ---
 
-A free theme by [Dreamr](https://dreamr-design.github.io/dreamr-web). More themes: https://dreamr-design.github.io/dreamr-web
+A free theme by [Dreamr](https://dreamrdesign.com). More themes: https://dreamrdesign.com
